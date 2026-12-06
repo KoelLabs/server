@@ -10,7 +10,7 @@
 ![Zizmor](https://github.com/KoelLabs/server/actions/workflows/zizmor.yml/badge.svg)
 ![Gitleaks Secret Scanning](https://github.com/KoelLabs/server/actions/workflows/gitleaks.yml/badge.svg)
 
-Contains the Python server that runs our ML inference. It is used by our [webapp](https://github.com/KoelLabs/webapp) repository and can be run directly as part of the webapp following instructions in that repository.
+Contains the Python server that runs our ML inference and pronunciation feedback logic. The server can be run independently by following the setup instructions below or the [development guide](DEVELOPMENT.md).
 
 Read about all our repositories [here](https://github.com/KoelLabs).
 
